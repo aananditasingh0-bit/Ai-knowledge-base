@@ -1,7 +1,7 @@
 {
-  "name": "ai-backend",
+  "name": "ai-knowledge-base-backend",
   "version": "1.0.0",
-  "description": "AI Knowledge Base Backend",
+  "description": "Express backend server with Gemini AI integration, MongoDB support, and semantic search capabilities for document management.",
   "main": "server.js",
   "type": "module",
   "scripts": {

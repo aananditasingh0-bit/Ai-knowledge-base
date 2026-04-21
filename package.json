@@ -1,7 +1,7 @@
 {
-  "name": "ai-base",
+  "name": "ai-knowledge-base",
   "version": "1.0.0",
-  "description": "",
+  "description": "An intelligent document management and Q&A system powered by Google Gemini AI. Upload documents, ask questions, get AI-powered answers with auto-summarization and semantic search.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"

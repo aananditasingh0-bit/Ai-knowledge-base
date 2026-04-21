@@ -1,6 +1,7 @@
 {
-  "name": "personal-ai-knowledge-base-frontend",
+  "name": "ai-knowledge-base-frontend",
   "version": "1.0.0",
+  "description": "React + Vite frontend for AI Knowledge Base with interactive chat, document upload, and semantic search.",
   "type": "module",
   "private": true,
   "scripts": {
