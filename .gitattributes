@@ -1,0 +1,23 @@
+# Language detection fix - tell GitHub Linguist what languages are actually used
+
+# JavaScript/JSX files
+*.js linguist-language=JavaScript
+*.jsx linguist-language=JavaScript
+Frontend/src/**/*.jsx linguist-language=JavaScript
+Backend/**/*.js linguist-language=JavaScript
+
+# Don't count these as code
+package-lock.json linguist-generated=true
+*.lock linguist-generated=true
+dist/** linguist-generated=true
+node_modules/** linguist-generated=true
+vector_store/** linguist-generated=true
+Data/** linguist-generated=true
+Backend/uploads/** linguist-generated=true
+
+# Markdown documentation
+*.md linguist-language=Markdown
+
+# Configuration files
+*.json linguist-language=JSON
+.env.* linguist-language=Properties
